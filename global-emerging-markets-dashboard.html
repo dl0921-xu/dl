@@ -155,10 +155,11 @@
 </footer>
 
 <script>
-const LAST_UPDATE = "2026-12-03";
+const LAST_UPDATE = "2026-12-10";
 /* DAILY_UPDATE_2026-08-24_V2 */
 /* DAILY_UPDATE_2026-08-24_V1 */
 const HISTORY = [
+ {date:"2026-12-10", title:"每日更新：新增7条政策条目，覆盖非洲、拉美、中东", summary:"新增条目：尼日利亚FRCN启动NCCG 2018全面修订（AI治理+网络安全+可持续发展）、肯尼亚Finance Act 2026税收特赦计划（12月31日截止）、肯尼亚Trust Administration Act 2026生效、巴西数字平台CIDE税提案（12月）、墨西哥2026杂项税务决议第四次修订（10月30日）、哥伦比亚法人财富税扩展征收、沙特《商业交易法》发布（2027年5月生效）。", meta:"影响：条目总数从309条增至316条", archive:null},
  {date:"2026-12-03", title:"每日更新：新增12条政策条目，覆盖非洲、东南亚、中东、离岸金融中心", summary:"新增条目：尼日利亚FRCN可持续发展报告数字平台上线（12月）、肯尼亚CMA市场中介机构治理新规（ESG+独立董事6年上限）、越南VNCG Code 2026发布（遵守或解释+ESG监督）、印尼Permenkum 24/2026年度报告强制提交、印尼OJK独立委员2年冷却期、印尼GR 38/2026国企治理框架、泰国DBD反代持措施强化（银行流水核查）、泰国SET信息披露规则改革（7月）、新加坡CGAC公司治理准则21项修订建议咨询（10月）、阿联酋CMA监管框架全面重构（1月生效）、开曼资本减免无需法院批准改革、BVI受益所有权受限访问机制启动。", meta:"影响：条目总数从297条增至309条", archive:null},
  {date:"2026-11-26", title:"每日更新：新增10条政策条目，覆盖东南亚、中东、拉美、离岸金融中心、俄罗斯、非洲", summary:"新增条目：泰国FBL豁免范围扩大、阿联酋跨司法管辖区转移与退出权利（第20/2025号令全面实施）、BVI年度财务申报(AFR)细化修订（11月2日）、墨西哥外国投资法国家安全审查机制（草案）、俄罗斯LLC/JSC法修订（董事责任收紧）、俄罗斯不友好国家投票限制延长至年底、沙特允许外国律所设立专业公司（11月）、巴西双重增值税模式改革实施、印尼反垄断宽大处理计划引入、肯尼亚数字治理监督要求强化（AI/网络安全）。", meta:"影响：条目总数从287条增至297条", archive:null},
  {date:"2026-11-19", title:"每日更新：新增8条政策条目，覆盖非洲、东南亚、中东、中国香港、离岸金融中心", summary:"新增条目：肯尼亚BRS大规模注销1851家公司（11月）、肯尼亚ESG强制报告制度（2027年1月起IFRS S1/S2）、尼日利亚CBN BOFIA修正案（金融科技系统重要性监管）、越南公司治理准则2026（遵守或解释+UBO+ESG）、印尼GR 38/2026国企治理集中化（BPI Danantara）、沙特CMA股东权利强化咨询（5%门槛）、香港无纸化证券市场规则正式生效（11月16日）、离岸三中心（开曼/BVI/百慕大）经济实质与UBO执法全面收紧。", meta:"影响：条目总数从279条增至287条", archive:null},
@@ -521,6 +522,13 @@ const DATA = [
 ,{ region:"中东", country:"阿联酋", regulator:"资本市场管理局（CMA）", title:"资本市场监管框架全面重构", summary:"根据2025年第32和33号联邦法令，原证券商品管理局（SCA）重组为资本市场管理局（CMA），2026年1月1日起生效；扩大执法权、跨境监管权；推动治理从\"合规清单\"向\"可证明运营治理\"转型。", category:"监管架构", status:"已生效", published:"2026-01-01", effective:"2026-01-01", source:"阿联酋CMA", url:"https://www.uaecma.gov.ae/" }
 ,{ region:"离岸金融中心", country:"开曼群岛", regulator:"总注册处", title:"资本减免制度改革（无需法院批准）", summary:"2026年1月1日起生效的《公司（修订）法》引入：偿付能力充足公司在董事签署偿付能力声明后可无需法院批准进行股本减免；简化实体类型间转换流程。", category:"公司法修订", status:"已生效", published:"2026-01-01", effective:"2026-01-01", source:"开曼群岛总注册处", url:"https://www.gov.ky/" }
 ,{ region:"离岸金融中心", country:"BVI", regulator:"金融服务委员会（FSC）", title:"受益所有权受限访问机制启动", summary:"自2026年4月1日起，针对特定\"合法利益\"申请人引入受限的受益所有权披露访问机制（10%阈值）；强化年度财务报表提交要求；取消被除名公司宽限期。", category:"受益所有权", status:"已生效", published:"2026-04-01", effective:"2026-04-01", source:"BVI金融服务委员会", url:"https://www.bvifsc.vg/" }
+,{ region:"非洲", country:"尼日利亚", regulator:"财务报告委员会（FRCN）", title:"《尼日利亚公司治理准则2018》全面修订启动", summary:"FRCN于2026年12月1日正式启动NCCG 2018修订，重点纳入AI治理监督、网络安全风险管理、可持续发展报告（IFRS S1/S2对齐）及受益所有权透明度。目前已进入利益相关方圆桌讨论阶段。", category:"董事会治理", status:"草案征求意见", published:"2026-12-01", effective:"—", source:"尼日利亚财务报告委员会（FRCN）", url:"https://frcnigeria.gov.ng/" }
+,{ region:"非洲", country:"肯尼亚", regulator:"肯尼亚税务局（KRA）", title:"Finance Act 2026税收特赦计划", summary:"2026年Finance Act引入税收特赦计划：企业须在2026年12月31日前结清截至2025年12月31日的历史欠税本金，可免除全部罚款和利息。同时扩大预扣税范围至互换费和商户服务费。", category:"税务改革", status:"已生效", published:"2026-06", effective:"2026", source:"肯尼亚税务局（KRA）", url:"https://www.kra.go.ke/" }
+,{ region:"非洲", country:"肯尼亚", regulator:"商业登记服务局（BRS）", title:"《信托管理法》2026生效", summary:"Trust Administration Act 2026生效后，BRS暂停受理新信托注册申请；对现有信托管理框架进行系统性规范。", category:"公司法修订", status:"已生效", published:"2026", effective:"2026", source:"肯尼亚商业登记服务局（BRS）", url:"https://brs.go.ke/" }
+,{ region:"拉美", country:"巴西", regulator:"联邦政府", title:"数字平台特别贡献税（CIDE）提案", summary:"2026年12月初，巴西政府提出对大型科技公司征收经济干预贡献税（CIDE），旨在捕获数字平台在巴西市场活动产生的税收。同时发布股息对外支付10%预提税适用细则草案。", category:"税务改革", status:"立法/审议中", published:"2026-12", effective:"—", source:"巴西联邦政府", url:"https://www.gov.br/" }
+,{ region:"拉美", country:"墨西哥", regulator:"税务管理服务局（SAT）", title:"2026年杂项税务决议第四次修订", summary:"2026年10月30日发布第四次修订：明确RFC更新规则、电子会计（CFDI）程序优化、税务自查减免罚款。同时修订所得税法扣除限额和亏损结转限制（年收入超5000万比索企业）。", category:"税务改革", status:"已生效", published:"2026-10-30", effective:"2026-10-30", source:"墨西哥SAT", url:"https://www.sat.gob.mx/" }
+,{ region:"拉美", country:"哥伦比亚", regulator:"税务海关总署（DIAN）", title:"法人财富税扩展征收", summary:"2026年将财富税（impuesto al patrimonio）征收范围扩展至法人实体，要求受影响的公司和常设机构立即合规。同时推进数字服务增值税扩围。", category:"税务改革", status:"已生效", published:"2026", effective:"2026", source:"哥伦比亚DIAN", url:"https://www.dian.gov.co/" }
+,{ region:"中东", country:"沙特阿拉伯", regulator:"商工部", title:"《商业交易法》发布（2027年5月生效）", summary:"沙特发布全新《商业交易法》，整合并现代化商业规则，涵盖会计记录、合同义务等。该法将于2027年5月正式生效，取代分散的旧法规。", category:"公司法修订", status:"已发布待实施", published:"2026", effective:"2027-05", source:"沙特商工部", url:"https://mc.gov.sa/" }
 ];
 const REGION_COLORS = {"非洲":"var(--africa)","东南亚":"var(--sea)","拉美":"var(--latam)","中东南亚":"var(--mesa)","中国":"var(--china)","离岸金融中心":"var(--offshore)","俄罗斯":"var(--russia)"};
 const STATUS_CLASS = {"已生效":"st-active","已发布待实施":"st-soon","草案征求意见":"st-draft","立法/审议中":"st-legis"};
