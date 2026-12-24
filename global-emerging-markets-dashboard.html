@@ -155,10 +155,11 @@
 </footer>
 
 <script>
-const LAST_UPDATE = "2026-12-17";
+const LAST_UPDATE = "2026-12-24";
 /* DAILY_UPDATE_2026-08-24_V2 */
 /* DAILY_UPDATE_2026-08-24_V1 */
 const HISTORY = [
+ {date:"2026-12-24", title:"每日更新：新增10条政策条目，覆盖非洲、东南亚、拉美、中东、中国、离岸金融中心、俄罗斯", summary:"新增条目：肯尼亚CMA新治理条例（错开式董事会更迭+ESG监督）、尼日利亚公司治理准则2026合规截止（女性董事≥30%+网络安全）、越南公司治理准则2026（Comply or Explain）+第296号政令（UBO+禁止名义持股）、印尼企业刑事责任扩展法+OJK独立专员冷却期、巴西受益所有权披露门槛降至5%+股息预扣税10%、墨西哥外资国家安全审查制度、欧盟第22轮制裁禁止担任俄公司治理职务。", meta:"影响：条目总数从331条增至341条", archive:null},
  {date:"2026-12-17", title:"每日更新：新增15条政策条目，覆盖非洲、东南亚、中东、中国、离岸金融中心、俄罗斯", summary:"新增条目：肯尼亚CMA新治理条例实施+治理秘书认证法、尼日利亚CGD 2026生效（董事任期上限+INED限制）+IFRS S1/S2路线图、新加坡年度申报确认制（10月20日）、越南企业注册数字化法令(296/2026)、印尼公司刑事责任扩大(Law 1/2026)、阿联酋CMA治理准则12月修订（独立董事≥1/3+电子投票）、沙特CMA亏损披露改革征求意见、中国发改委ODI第49号令生效（12月1日）+公司法5年缴资执行、开曼公司法修订(1月)+CRS修订、BVI受益所有权访问扩展(4月)、俄罗斯第954号法令（投票限制延至2028）+董事会程序法(237-FZ)。", meta:"影响：条目总数从316条增至331条", archive:null},
  {date:"2026-12-10", title:"每日更新：新增7条政策条目，覆盖非洲、拉美、中东", summary:"新增条目：尼日利亚FRCN启动NCCG 2018全面修订（AI治理+网络安全+可持续发展）、肯尼亚Finance Act 2026税收特赦计划（12月31日截止）、肯尼亚Trust Administration Act 2026生效、巴西数字平台CIDE税提案（12月）、墨西哥2026杂项税务决议第四次修订（10月30日）、哥伦比亚法人财富税扩展征收、沙特《商业交易法》发布（2027年5月生效）。", meta:"影响：条目总数从309条增至316条", archive:null},
  {date:"2026-12-03", title:"每日更新：新增12条政策条目，覆盖非洲、东南亚、中东、离岸金融中心", summary:"新增条目：尼日利亚FRCN可持续发展报告数字平台上线（12月）、肯尼亚CMA市场中介机构治理新规（ESG+独立董事6年上限）、越南VNCG Code 2026发布（遵守或解释+ESG监督）、印尼Permenkum 24/2026年度报告强制提交、印尼OJK独立委员2年冷却期、印尼GR 38/2026国企治理框架、泰国DBD反代持措施强化（银行流水核查）、泰国SET信息披露规则改革（7月）、新加坡CGAC公司治理准则21项修订建议咨询（10月）、阿联酋CMA监管框架全面重构（1月生效）、开曼资本减免无需法院批准改革、BVI受益所有权受限访问机制启动。", meta:"影响：条目总数从297条增至309条", archive:null},
@@ -545,6 +546,16 @@ const DATA = [
 ,{ region:"离岸金融中心", country:"BVI", regulator:"金融服务委员会（FSC）", title:"受益所有权信息访问扩展", summary:"自2026年4月1日起，具备合法利益的特定人士可获准访问有限受益所有权信息（仅限AML/CFT/CPF目的）。门槛调整为10%，通过VIRRGIN系统申报。", category:"透明度/披露", status:"已生效", published:"2026-04-01", effective:"2026-04-01", source:"BVI FSC", url:"https://www.bvifsc.vg/" }
 ,{ region:"俄罗斯", country:"俄罗斯", regulator:"总统", title:"第954号法令：不友好司法管辖区投票限制延期", summary:"2026年12月16日签署，将能源/工程/贸易领域大型企业排除不友好司法管辖区共同所有人投票权的措施延期至2028年12月31日。", category:"公司治理", status:"已生效", published:"2026-12-16", effective:"2026-12-16", source:"俄罗斯总统/克里姆林宫", url:"http://kremlin.ru/" }
 ,{ region:"俄罗斯", country:"俄罗斯", regulator:"议会", title:"第237-FZ号联邦法：董事会程序规范化", summary:"2026年7月15日生效，明确董事提前终止职务的理由（辞职/死亡/取消资格），引入替代董事选举机制（须章程明确允许）。", category:"董事会治理", status:"已生效", published:"2026-07-15", effective:"2026-07-15", source:"俄罗斯议会", url:"https://duma.gov.ru/" }
+,{ region:"非洲", country:"肯尼亚", regulator:"资本市场管理局（CMA）", title:"《2025年资本市场公司治理条例》", summary:"CMA批准新治理条例取代2011年旧规：引入错开式董事会更迭机制防止全体同时离任、ESG准则草案要求董事会直接负责可持续发展监督、独立董事任期上限6年。", category:"董事会治理", status:"已生效", published:"2025", effective:"2026", source:"肯尼亚CMA", url:"https://www.cma.go.ke/" }
+,{ region:"非洲", country:"尼日利亚", regulator:"SEC / FRC", title:"《尼日利亚公司治理准则》2026合规截止", summary:"2026年1月10日发布修订版准则，12月31日为强制合规截止日：董事会女性比例≥30%、ESG与网络安全治理纳入强制披露、独立非执行董事持股上限降至5%以下。", category:"董事会治理", status:"已生效", published:"2026-01-10", effective:"2026-12-31", source:"尼日利亚SEC", url:"https://sec.gov.ng/" }
+,{ region:"东南亚", country:"越南", regulator:"政府/SSI", title:"《越南公司治理准则2026》(VN CG Code 2026)", summary:"2026年2月发布，对标G20/OECD原则，引入Comply or Explain机制，强化董事会ESG/风险监督职责和股东权利保护。适用于上市及公众公司。", category:"董事会治理", status:"已生效", published:"2026-02", effective:"2026-02", source:"越南国家证券委员会（SSC）", url:"https://ssc.gov.vn/" }
+,{ region:"东南亚", country:"越南", regulator:"政府", title:"第296/2026/ND-CP号政令：企业登记改革", summary:"2026年7月生效：强制受益所有人披露（家族合并持股25%门槛）、明确禁止名义持股安排、营业暂停最长期限24个月、推进VNeID数字化登记。", category:"透明度/披露", status:"已生效", published:"2026-07", effective:"2026-07", source:"越南政府", url:"https://chinhphu.vn/" }
+,{ region:"东南亚", country:"印度尼西亚", regulator:"议会", title:"第1/2026号法律：企业刑事责任扩展", summary:"大幅扩展企业刑事责任范围：公司内部管控/政策/监督不足即可归责，董事和专员个人暴露风险增加。", category:"公司法修订", status:"已生效", published:"2026", effective:"2026", source:"印度尼西亚议会", url:"https://www.dpr.go.id/" }
+,{ region:"东南亚", country:"印度尼西亚", regulator:"金融服务管理局（OJK）", title:"独立专员冷却期制度", summary:"OJK 2026年新规：前高管转任独立专员须经过2年冷却期，强化审计委员会成员独立性要求。", category:"董事会治理", status:"已生效", published:"2026", effective:"2026", source:"印度尼西亚OJK", url:"https://www.ojk.go.id/" }
+,{ region:"拉美", country:"巴西", regulator:"CVM", title:"受益所有权披露门槛下调至5%", summary:"CVM更新指引：B3上市公司及部分外资持股私营实体的受益所有权披露门槛从10%下调至5%，对标FATF标准。", category:"透明度/披露", status:"已生效", published:"2026", effective:"2026", source:"巴西CVM", url:"https://www.cvm.gov.br/" }
+,{ region:"拉美", country:"巴西", regulator:"联邦税务局", title:"股息汇出征收10%预扣税", summary:"自2026年1月1日起，对向非居民股东支付的股息征收10%预扣所得税，终结巴西长期以来的免税红利政策。", category:"税务改革", status:"已生效", published:"2025", effective:"2026-01-01", source:"巴西联邦税务局（RFB）", url:"https://www.gov.br/receitafederal/" }
+,{ region:"拉美", country:"墨西哥", regulator:"国家外商投资委员会（CNIE）", title:"外商投资国家安全审查制度", summary:"2026年11月修改《外商投资法》：外国投资者收购墨西哥公司>49%股权涉及敏感行业且达资产阈值时，须经CNIE国家安全审查批准。", category:"外资准入", status:"已生效", published:"2026-11", effective:"2026-11", source:"墨西哥经济部", url:"https://www.gob.mx/economia" }
+,{ region:"俄罗斯", country:"俄罗斯", regulator:"欧盟", title:"欧盟第22轮制裁：禁止担任俄公司治理职务", summary:"2026年12月发布，2027年3月19日起欧盟人士原则上不得担任俄罗斯公司（AO/OOO）治理机构职务。PEP人物自2026年12月18日起即须遵守。", category:"公司治理", status:"已发布待实施", published:"2026-12", effective:"2027-03-19", source:"欧盟官方公报", url:"https://eur-lex.europa.eu/" }
 ];
 const REGION_COLORS = {"非洲":"var(--africa)","东南亚":"var(--sea)","拉美":"var(--latam)","中东南亚":"var(--mesa)","中国":"var(--china)","离岸金融中心":"var(--offshore)","俄罗斯":"var(--russia)"};
 const STATUS_CLASS = {"已生效":"st-active","已发布待实施":"st-soon","草案征求意见":"st-draft","立法/审议中":"st-legis"};
