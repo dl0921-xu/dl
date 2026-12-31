@@ -25,7 +25,12 @@
  }
  *{box-sizing:border-box;}
  body{margin:0;font-family:"PingFang SC","Microsoft YaHei",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;}
- header{background:linear-gradient(135deg,var(--blue) 0%,#003a94 100%);color:#fff;padding:26px 32px 22px;border-bottom:4px solid var(--gold);}
+ header{background:linear-gradient(135deg,var(--blue) 0%,#003a94 100%);color:#fff;padding:26px 32px 22px;border-bottom:4px solid var(--gold);display:flex;justify-content:space-between;align-items:flex-start;gap:24px;}
+ .header-left{flex:1;min-width:0;}
+ .header-right{flex-shrink:0;text-align:right;max-width:320px;}
+ .header-right .hdate{font-size:13px;color:#cdd9f0;margin-bottom:6px;}
+ .header-right .hdate b{color:#fff;font-weight:700;}
+ .header-right .hquote{font-size:12.5px;color:var(--gold);font-style:italic;line-height:1.55;padding:8px 12px;border-left:3px solid var(--gold);background:rgba(212,175,55,.08);border-radius:0 8px 8px 0;text-align:left;}
  .brand{display:flex;align-items:center;gap:12px;}
  .brand .logo{font-weight:800;letter-spacing:1px;font-size:20px;background:var(--gold);color:var(--blue);padding:6px 10px;border-radius:6px;}
  .brand .sub{font-size:12.5px;color:#cdd9f0;margin-top:2px;}
@@ -85,6 +90,7 @@
 <body>
 
 <header>
+ <div class="header-left">
  <div class="brand">
  <div class="logo">TRANSSION</div>
  <div>
@@ -100,6 +106,11 @@
  <div class="actions" style="margin-top:14px;">
    <a class="tablink active" href="#dashboard" data-tab="dashboard">当前看板</a>
    <a class="tablink" href="#history" data-tab="history">历史档案</a>
+ </div>
+ </div>
+ <div class="header-right">
+ <div class="hdate" id="hDate"></div>
+ <div class="hquote" id="hQuote"></div>
  </div>
 </header>
 
@@ -162,6 +173,7 @@
 
 <script>
 const LAST_UPDATE = "2026-12-24";
+const QUOTE = "合规不是终点，而是持续前行的起点。—— 2026年最后一期，感谢一年的坚守。";
 /* DAILY_UPDATE_2026-08-24_V2 */
 /* DAILY_UPDATE_2026-08-24_V1 */
 const HISTORY = [
@@ -629,6 +641,14 @@ document.querySelectorAll("[data-tab]").forEach(el=>el.addEventListener("click",
  if(tab==="history") renderHistory();
 }));
 document.getElementById("searchBox").addEventListener("input",e=>{ state.q=e.target.value.trim(); render(); if(document.getElementById("historyPanel").classList.contains("active")) renderHistory(); });
+// Render header date + quote
+(function(){
+ const d = new Date();
+ const weekdays = ['日','一','二','三','四','五','六'];
+ const dateStr = d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日 星期'+weekdays[d.getDay()];
+ document.getElementById('hDate').innerHTML = '<b>'+dateStr+'</b>';
+ document.getElementById('hQuote').textContent = '「'+QUOTE+'」';
+})();
 buildCats(); renderStats(); render(); renderHistory();
 </script>
 </body>
